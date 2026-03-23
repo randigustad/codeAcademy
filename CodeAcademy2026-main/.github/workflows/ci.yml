@@ -2,7 +2,7 @@ name: workflow
 on:
   pull_request:
     paths:
-      - '1-DevOps/idempotweet/**'
+      - 'CodeAcademy2026-main/1-DevOps/idempotweet/**'
   workflow_call:
 
 
